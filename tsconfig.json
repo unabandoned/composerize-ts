@@ -10,7 +10,6 @@
       "node_modules/@types"
     ],
     "types": ["node"],
-    "sourceMap": true,
     "outDir": "./dist/cjs",
     "rootDir": "./src",
     "strict": true,

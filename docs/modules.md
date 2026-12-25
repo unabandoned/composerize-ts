@@ -1,10 +1,10 @@
-[composerize-ts](README.md) / Modules
+[**@unabandoned/composerize-ts**](README.md)
 
-# composerize-ts
+***
 
-## Table of contents
+# @unabandoned/composerize-ts
 
-### Modules
+## Modules
 
-- [index](modules/index.md)
-- [types](modules/types.md)
+- [index](index/README.md)
+- [types](types/README.md)
