@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.11](https://github.com/unabandoned/composerize-ts/compare/composerize-ts-v0.9.10...composerize-ts-v0.9.11) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files and drop prettier ([#172](https://github.com/unabandoned/composerize-ts/issues/172)) ([a52132f](https://github.com/unabandoned/composerize-ts/commit/a52132fcdd75fe103dfa0f41bb4331bfd03c3653))
+
 ## [0.9.10](https://github.com/unabandoned/composerize-ts/compare/composerize-ts-v0.9.9...composerize-ts-v0.9.10) (2026-12-25)
 
 
