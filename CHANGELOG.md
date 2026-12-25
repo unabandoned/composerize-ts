@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.10](https://github.com/unabandoned/composerize-ts/compare/composerize-ts-v0.9.9...composerize-ts-v0.9.10) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ip-address to v10.7.8 ([#167](https://github.com/unabandoned/composerize-ts/issues/167)) ([4611a3e](https://github.com/unabandoned/composerize-ts/commit/4611a3eb2a6eeeacec7beeceb0f6b7f7b01a9d83))
+
 ## [0.9.9](https://github.com/unabandoned/composerize-ts/compare/composerize-ts-v0.9.8...composerize-ts-v0.9.9) (2026-12-24)
 
 

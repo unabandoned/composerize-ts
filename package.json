@@ -1,6 +1,6 @@
 {
   "name": "@unabandoned/composerize-ts",
-  "version": "0.9.9",
+  "version": "0.9.10",
   "description": "Turns docker run commands into docker-compose files!",
   "keywords": [
     "docker",
