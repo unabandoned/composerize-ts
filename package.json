@@ -65,6 +65,7 @@
   "overrides": {
     "typedoc": {
       "minimatch": "$minimatch"
-    }
+    },
+    "debug": "npm:@unabandoned/debug@^5.0.0"
   }
 }
